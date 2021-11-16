@@ -6,6 +6,7 @@ This is the coding documentation for the Truckee Robotics Team.
 The brute force scripts, BruteforceRed.java and BruteforceBlue.java, use a move by time method to achieve goals. The reason why it’s called bruteforce is because it has no idea where it is or what it’s doing so it can easily go wrong.
 
 [BruteforceBlue code](https://github.com/truckeerobotics/FtcRobotController/blob/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/BruteforceBlue.java)
+
 [BruteforceRed code](https://github.com/truckeerobotics/FtcRobotController/blob/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/BruteforceRed.java)
 
 ### Functions:
