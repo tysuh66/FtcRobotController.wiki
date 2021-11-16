@@ -15,11 +15,11 @@ Returns an array of doubles with the correct power calculations for a mecanum wh
 The parameters are based on a controller layout. For example, y is the left joystick y if you were driving this robot with a controller.
 Parameters: double y, double x, double rx.
 Usage:
-`double[]  powers = calcPower(1, 0, 0);`
-`motorFrontLeft.setPower(powers[0]);`
-`motorBackLeft.setPower(powers[1]);`
-`motorFrontRight.setPower(powers[2]);`
-`motorBackRight.setPower(powers[3]);`
+`double[]  powers = calcPower(1, 0, 0);
+motorFrontLeft.setPower(powers[0]);
+motorBackLeft.setPower(powers[1]);
+motorFrontRight.setPower(powers[2]);
+motorBackRight.setPower(powers[3]);`
 //this would go forward
 
 What do these scripts do:
