@@ -16,11 +16,11 @@ The parameters are based on a controller layout. For example, y is the left joys
 Parameters: double y, double x, double rx.
 Usage:
 
-`double[]  powers = calcPower(1, 0, 0);
-motorFrontLeft.setPower(powers[0]);
-motorBackLeft.setPower(powers[1]);
-motorFrontRight.setPower(powers[2]);
-motorBackRight.setPower(powers[3]);
+`double[]  powers = calcPower(1, 0, 0);<br>
+motorFrontLeft.setPower(powers[0]);<br>
+motorBackLeft.setPower(powers[1]);<br>
+motorFrontRight.setPower(powers[2]);<br>
+motorBackRight.setPower(powers[3]);<br>
 //this would go forward`
 
 What do these scripts do:
