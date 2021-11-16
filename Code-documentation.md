@@ -15,7 +15,7 @@ Returns an array of doubles with the correct power calculations for a mecanum wh
 The parameters are based on a controller layout. For example, y is the left joystick y if you were driving this robot with a controller.
 Parameters: double y, double x, double rx.
 
-**What do these scripts do:**
+### What do these scripts do:
 BruteforceRed.java will drive backwards for 0.3 seconds, strafe to the right for 2.5 seconds, turn on the spinning wheel for 3 seconds, drive backwards into the storage box for 1.5 seconds, finally all motors will be turned off. All movements are done with motors at half speed.
 
 BruteforceBlue.java will strafe to the left  for 0.5 seconds, drive forward for 2.6 seconds, turn on the spinning wheel for 3 seconds, pause for 0.5 seconds, strafe to the left into the storage box for 1.5 seconds, and finally all motors will have power set to 0.
