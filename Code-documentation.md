@@ -26,7 +26,7 @@ motorFrontRight.setPower(powers[2]);
 
 motorBackRight.setPower(powers[3]);`
 
-`//this would go forward`
+//this would go forward`
 
 What do these scripts do:
 BruteforceRed.java will drive backwards for 0.3 seconds, strafe to the right for 2.5 seconds, turn on the spinning wheel for 3 seconds, drive backwards into the storage box for 1.5 seconds, finally all motors will be turned off. All movements are done with motors at half speed.
