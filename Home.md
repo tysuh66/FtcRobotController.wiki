@@ -1,4 +1,4 @@
-Welcome to the FtcRobotController wiki!
+Welcome to the Truckee Robotics documentation and wiki!
 
 Code documentation: [docs](https://github.com/truckeerobotics/FtcRobotController/wiki/Code-documentation)
 
