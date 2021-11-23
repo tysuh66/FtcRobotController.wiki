@@ -7,7 +7,9 @@ HOW TO CONNECT:
 `open command prompt and run the following commands:`
 
 `cd desktop`
+
 `cd platform-tools`
+
 `adb tcpip 5555`
 
 
