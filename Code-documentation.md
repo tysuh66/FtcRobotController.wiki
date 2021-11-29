@@ -46,4 +46,14 @@ Hold B: intake outputs
 Left bumper: spin wheel
 Right bumper: spin wheel opposite way
 
+Control | Direction moved
+----- | ----------------
+Left joystick y | move forward/backwards
+Left joystick x | strafe left/right
+Right joystick x | rotate left/right
+Hold X | intake take in
+Hold B | intake outputs
+Left bumper | spin wheel
+Right bumper | spin wheel opposite way
+
 There are no functions defined in this script.
