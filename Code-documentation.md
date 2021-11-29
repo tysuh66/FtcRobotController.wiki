@@ -16,7 +16,7 @@ The parameters are based on a controller layout. For example, y is the left joys
 
 Parameters: double y, double x, double rx.
 
-**Usage: **
+**Usage:**
 ```java
 //move forward
 calcPower(1, 0, 0);
