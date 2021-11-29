@@ -46,8 +46,8 @@ Controler 1 | Movement
 Left joystick y | move forward/backwards
 Left joystick x | strafe left/right
 Right joystick x | spin left/right
-Left bumper | spin wheel in normal direction
-Right bumper | spin wheel in other direction
+Left bumper | spin wheel
+Right bumper | spin wheel backwords
 
 Controler 2 | Movement
 ----- | ----------------
