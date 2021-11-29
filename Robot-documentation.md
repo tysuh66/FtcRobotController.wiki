@@ -2,15 +2,17 @@
 This is the documentation for the robot
 
 HOW TO CONNECT: 
-`connect to {TEAMNUMBER}-RC via wifi`
+```
+connect to {TEAMNUMBER}-RC via wifi
 
-`open command prompt and run the following commands:`
+open command prompt and run the following commands:
 
-`cd desktop`
+cd desktop
 
-`cd platform-tools`
+cd platform-tools
 
-`adb tcpip 5555`
+adb tcpip 5555
+```
 
 
 ## Robot 1 (Bigboi)
