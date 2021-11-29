@@ -13,8 +13,10 @@ The brute force scripts, BruteforceRed.java and BruteforceBlue.java, use a move 
 **calcPower**
 Sets the wheels on the robot to the correct power calculations for a mecanum wheel robot.
 The parameters are based on a controller layout. For example, y is the left joystick y if you were driving this robot with a controller.
+
 Parameters: double y, double x, double rx.
-Usage: 
+
+**Usage: **
 ```java
 //move forward
 calcPower(1, 0, 0);
