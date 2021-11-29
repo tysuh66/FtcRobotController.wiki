@@ -41,7 +41,7 @@ The big boi script: bigboi.java uses a controller to control a mecanum wheel rob
 
 **The controls are:**
 
-Control | Direction moved
+Controler 1 | Movement
 ----- | ----------------
 Left joystick y | move forward/backwards
 Left joystick x | strafe left/right
@@ -52,5 +52,12 @@ Dpad up (controller 2) | arm up
 Dpad down (controller 2) | arm down
 Left bumper | spin wheel
 Right bumper | spin wheel opposite way
+
+Controler 2 | Movement
+----- | ----------------
+Hold X | intake take in
+Hold B | intake outputs
+Dpad up | arm up
+Dpad down | arm down
 
 There are no functions defined in this script.
