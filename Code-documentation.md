@@ -11,9 +11,20 @@ The brute force scripts, BruteforceRed.java and BruteforceBlue.java, use a move 
 
 ### Functions:
 calcPower
-Returns an array of doubles with the correct power calculations for a mecanum wheel robot.
+Sets the wheels on the robot to the correct power calculations for a mecanum wheel robot.
 The parameters are based on a controller layout. For example, y is the left joystick y if you were driving this robot with a controller.
 Parameters: double y, double x, double rx.
+Usage: 
+```java
+//move forward
+calcPower(1, 0, 0);
+//move backwords
+calcPower(-1, 0, 0);
+//strafe left
+calcPower(0, -1, 0);
+//spin right
+calcPower(0, 0, 1);
+```
 
 ### What do these scripts do:
 BruteforceRed.java will drive backwards for 0.3 seconds, strafe to the right for 2.5 seconds, turn on the spinning wheel for 3 seconds, drive backwards into the storage box for 1.5 seconds, finally all motors will be turned off. All movements are done with motors at half speed.
