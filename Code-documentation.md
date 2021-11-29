@@ -10,7 +10,7 @@ The brute force scripts, BruteforceRed.java and BruteforceBlue.java, use a move 
 [BruteforceRed code](https://github.com/truckeerobotics/FtcRobotController/blob/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/BruteforceRed.java)
 
 ### Functions:
-calcPower
+**calcPower**
 Sets the wheels on the robot to the correct power calculations for a mecanum wheel robot.
 The parameters are based on a controller layout. For example, y is the left joystick y if you were driving this robot with a controller.
 Parameters: double y, double x, double rx.
@@ -37,14 +37,7 @@ The big boi script: bigboi.java uses a controller to control a mecanum wheel rob
 
 [Bigboi github code](https://github.com/truckeerobotics/FtcRobotController/blob/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/Bigboi.java)
 
-The controls are:
-Left joystick y: move forward/backwards
-Left joystick x: strafe left/right
-Right joystick x: rotate left/right
-Hold X: intake take in
-Hold B: intake outputs
-Left bumper: spin wheel
-Right bumper: spin wheel opposite way
+**The controls are:**
 
 Control | Direction moved
 ----- | ----------------
