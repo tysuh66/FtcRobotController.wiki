@@ -46,10 +46,6 @@ Controler 1 | Movement
 Left joystick y | move forward/backwards
 Left joystick x | strafe left/right
 Right joystick x | rotate left/right
-Hold X (controller 2) | intake take in
-Hold B (controller 2) | intake outputs
-Dpad up (controller 2) | arm up
-Dpad down (controller 2) | arm down
 Left bumper | spin wheel
 Right bumper | spin wheel opposite way
 
