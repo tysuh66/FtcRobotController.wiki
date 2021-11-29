@@ -45,15 +45,15 @@ Controler 1 | Movement
 ----- | ----------------
 Left joystick y | move forward/backwards
 Left joystick x | strafe left/right
-Right joystick x | rotate left/right
-Left bumper | spin wheel
-Right bumper | spin wheel opposite way
+Right joystick x | spin left/right
+Left bumper | spin wheel in normal direction
+Right bumper | spin wheel in other direction
 
 Controler 2 | Movement
 ----- | ----------------
-Hold X | intake take in
+Hold X | intake takes in
 Hold B | intake outputs
-Dpad up | arm up
-Dpad down | arm down
+Dpad up | arm moves up
+Dpad down | arm moves down
 
 There are no functions defined in this script.
