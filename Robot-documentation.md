@@ -44,5 +44,5 @@ Amount | Part | Price | Link
 ----- | ----- | ----- | -----
 1 | Control hub | $300.00 | [link](https://www.revrobotics.com/rev-31-1595/)
 1 | Driver hub | $200.00 | [link](https://www.revrobotics.com/rev-31-1596/)
-4 | NeveRest Orbital 20 Gearmotor | $33.00 | [link](https://www.andymark.com/products/neverest-orbital-20-gearmotor?quantity=1&Power%20Connector=JST-VH-2%20(am-3637b))
+4 | NeveRest Classic 40 Gearmotor | $29.95 | [link](https://www.andymark.com/products/neverest-classic-40-gearmotor?Power%20Connector=JST-VH-2%20(am-2964b)&quantity=1)
 4 | NeveRest Classic 60 Gearmotor | $31.50 | [link](https://www.andymark.com/products/neverest-classic-60-gearmotor?quantity=1&Power%20Connector=Anderson%20Powerpole%2015A%20(am-3103))
