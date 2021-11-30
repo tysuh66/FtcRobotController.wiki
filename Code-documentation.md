@@ -9,13 +9,14 @@ The brute force scripts, BruteforceRed.java and BruteforceBlue.java, use a move 
 [BruteforceRed code](https://github.com/truckeerobotics/FtcRobotController/blob/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/BruteforceRed.java)
 
 ## Functions
-**calcPower**
+The following are all the functions inside of our bruteforce scripts
+### calcPower
 Sets the wheels on the robot to the correct power calculations for a mecanum wheel robot.
 The parameters are based on a controller layout. For example, y is the left joystick y if you were driving this robot with a controller.
 
 Parameters: double y, double x, double rx.
 
-## Usage
+**Usage**
 ```java
 //move forward
 calcPower(1, 0, 0);
