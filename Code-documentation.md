@@ -1,16 +1,16 @@
 This is the coding documentation for the Truckee Robotics Team.
 
 
-# Bruteforce Script
-The brute force scripts, BruteforceRed.java and BruteforceBlue.java, use a move by time method to achieve goals. The reason why it’s called bruteforce is because the robot does not know what its location is.
+# Bruteforce Scripts
+The two scripts, BruteforceRed.java and BruteforceBlue.java, use a move by time method to achieve goals. The reason why it’s called bruteforce is because the robot does not know what its location is.
 
 [BruteforceBlue code](https://github.com/truckeerobotics/FtcRobotController/blob/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/BruteforceBlue.java)
 
 [BruteforceRed code](https://github.com/truckeerobotics/FtcRobotController/blob/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/BruteforceRed.java)
 
 ## Functions
-The following are all the functions inside of our bruteforce scripts
-### calcPower
+The following functions are all of the self-coded functions used in the bruteforce scripts
+### Calc Power
 Sets the wheels on the robot to the correct power calculations for a mecanum wheel robot.
 The parameters are based on a controller layout. For example, y is the left joystick y if you were driving this robot with a controller.
 
