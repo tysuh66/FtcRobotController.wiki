@@ -41,6 +41,8 @@ Port Num | Motor
 4 (Motor) | Arm motor
 
 ### Parts list:
-Part | Price | Link
------ | ----- | -----
-Control hub | $300.00 | [link](https://www.revrobotics.com/rev-31-1595/)
+Amount | Part | Price | Link
+----- | ----- | ----- | -----
+1 | Control hub | $300.00 | [link](https://www.revrobotics.com/rev-31-1595/)
+1 | Driver hub | $200.00 | [link](https://www.revrobotics.com/rev-31-1596/)
+4 | NeveRest Orbital 20 Gearmotor | $33.00 | [link](https://www.andymark.com/products/neverest-orbital-20-gearmotor?quantity=1&Power%20Connector=JST-VH-2%20(am-3637b))
