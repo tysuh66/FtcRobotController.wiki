@@ -19,10 +19,9 @@ adb tcpip 5555
 ![](https://media.discordapp.net/attachments/891812021203525675/910581067449249792/IMG_3231.jpg)
 ![](https://media.discordapp.net/attachments/891812021203525675/910581067101110343/IMG_3233.jpg)
 ![](https://media.discordapp.net/attachments/891812021203525675/910581066627174460/IMG_3234.jpg)
-![](https://media.discordapp.net/attachments/891812021203525675/910581066182570024/IMG_3235.jpg)
 ### Harwaremap
 Controler hub:
-Port | Motor
+Port Num | Motor
 ----- | ----------------
 1 (Motor) | Front Left Motor
 2 (Motor) | Back Left Motor
@@ -32,7 +31,7 @@ Port | Motor
 2 (Servo) | Arm wrist
 
 Expansion hub:
-Port | Motor
+Port Num | Motor
 ----- | ----------------
 1 (Motor) | Spin Wheel
 2 (Motor) | Intake 1
