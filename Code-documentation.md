@@ -54,7 +54,7 @@ Button | Action
 ----- | ----------------
 Hold X | intake takes in
 Hold B | intake outputs
-Dpad up | arm moves up
-Dpad down | arm moves down
+Dpad up | linear slide moves up
+Dpad down | linear slide moves down
 
 There are no functions defined in this script.
