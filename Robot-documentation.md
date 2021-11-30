@@ -16,11 +16,11 @@ adb tcpip 5555
 ```
 
 
-## Robot 1 (Bigboi)
+# Robot 1 (Bigboi)
 ![](https://media.discordapp.net/attachments/891812021203525675/910581067449249792/IMG_3231.jpg)
 ![](https://media.discordapp.net/attachments/891812021203525675/910581067101110343/IMG_3233.jpg)
 ![](https://media.discordapp.net/attachments/891812021203525675/910581066627174460/IMG_3234.jpg)
-### Harwaremap
+## Harwaremap
 Controler hub:
 Port Num | Motor
 ----- | ----------------
@@ -39,7 +39,7 @@ Port Num | Motor
 3 (Motor) | Intake 2
 4 (Motor) | Arm motor
 
-### Parts list
+## Parts list
 Amount | Part | Price | Link
 ----- | ----- | ----- | -----
 1 | Control hub | $300.00 | [link](https://www.revrobotics.com/rev-31-1595/)
