@@ -1,6 +1,8 @@
 # Robot documentation
 This is the documentation for the robot
 
+Our robot is a mecanum drive design. We used this design so we could easily move in all directions without having to turn as much as other robots. We have an arm the uses a linear slide and chains to pull it up and down. To get game pieces inside our linear slide arm we have built an intake. We also have a wheel that can turn the duck carousel. We are currently using the brand new Control Hub on our robot along with a Driver Hub as their more reliable and easy to mount. We have one camera which is plugged into the Control Hub's integrated USB ports. 
+
 HOW TO CONNECT: 
 ```
 connect to {TEAMNUMBER}-RC via wifi
@@ -37,3 +39,8 @@ Port Num | Motor
 2 (Motor) | Intake 1
 3 (Motor) | Intake 2
 4 (Motor) | Arm motor
+
+### Parts list:
+Part | Price | Link
+----- | ----- | -----
+Control hub | $300.00 | [link](https://www.revrobotics.com/rev-31-1595/)
