@@ -18,8 +18,7 @@ adb tcpip 5555
 
 
 ## Robot 1 (Bigboi)
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
-![](https://media.discordapp.net/attachments/891812021203525675/910581067449249792/IMG_3231.jpg | width=100)
+![](https://media.discordapp.net/attachments/891812021203525675/910581067449249792/IMG_3231.jpg)
 ![](https://media.discordapp.net/attachments/891812021203525675/910581067101110343/IMG_3233.jpg)
 ![](https://media.discordapp.net/attachments/891812021203525675/910581066627174460/IMG_3234.jpg)
 ### Harwaremap
