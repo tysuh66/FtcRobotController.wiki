@@ -1,6 +1,6 @@
 Welcome to the Truckee Robotics documentation and wiki!
 
-We are team number 20285 in the FIRST TECH CHALLENGE and competing in Nevada county.
+We are team number 20285 in the FIRST TECH CHALLENGE.
 
 Code documentation: [docs](https://github.com/truckeerobotics/FtcRobotController/wiki/Code-documentation)
 
