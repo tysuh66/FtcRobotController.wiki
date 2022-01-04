@@ -20,7 +20,7 @@ adb tcpip 5555
 ![](https://media.discordapp.net/attachments/891812021203525675/910581067449249792/IMG_3231.jpg)
 ![](https://media.discordapp.net/attachments/891812021203525675/910581067101110343/IMG_3233.jpg)
 ![](https://media.discordapp.net/attachments/891812021203525675/910581066627174460/IMG_3234.jpg)
-## Harwaremap
+## Hardware Map
 Controler hub:
 Port Num | Motor
 ----- | ----------------
