@@ -4,6 +4,6 @@ We are team number 20285 in the FIRST TECH CHALLENGE.
 
 [Code Documentation](https://github.com/truckeerobotics/FtcRobotController/wiki/Code-documentation)
 
-[Robot Documentation](https://github.com/truckeerobotics/FtcRobotController/wiki/Robot-documentation)
+[Robot Documentation](https://github.com/truckeerobotics/FtcRobotController/wiki)
 
-[Driver Documentation](https://github.com/truckeerobotics/FtcRobotController/wiki/Driver-Documentation)
+[Driver Documentation](https://github.com/truckeerobotics/FtcRobotController/wiki)
