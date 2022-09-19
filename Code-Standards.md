@@ -12,11 +12,23 @@ Local Variables - camelCase
 
 Javadocs will be used for class and function comments. 
 
+### Function Comment:  
+  
 ```java
 /**
-* Describe the method here
+* Describe the method
+* Second line describing method
 * @param numA Describe param by this name
 * @param numB Describe another param
-* @return type This returns something
+* @return int This returns something
+*/
+```
+
+### Class Comment:  
+  
+```java
+/**
+* Class description
+* additional info
 */
 ```
