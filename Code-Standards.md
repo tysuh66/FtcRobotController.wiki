@@ -41,5 +41,5 @@ Put comments before the line or section of code you wish to describe. Use a spac
 
 ```java
 // Gets a smoothed input that is in the correct direction
-double smoothedInput = (-input/10)*smoother
+double smoothedInput = (-input/10)*smoother;
 ```
