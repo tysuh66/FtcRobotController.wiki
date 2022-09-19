@@ -32,3 +32,9 @@ Javadocs will be used for class and function comments.
 * additional info
 */
 ```
+
+### Additional Comments:
+
+Only use comments to explain a complicated line of code or something likely to cause confusion.
+
+Put comments before the line or section of code you wish to describe. Use a space before the comment and capitalize the first word. Do not add periods to the end of the comments. Make additional comment lines as necessary.
